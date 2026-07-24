@@ -1,1 +1,1 @@
-# trading-bot
+# trdng-bt 
